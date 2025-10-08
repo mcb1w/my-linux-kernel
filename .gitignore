@@ -1,0 +1,14 @@
+# Бинарники и временные файлы
+*.ko
+*.o
+*.mod.c
+*.symvers
+*.cmd
+*.tmp
+vmlinux
+System.map
+modules/
+modules.builtin
+modules.order
+*.log
+.DS_Store
